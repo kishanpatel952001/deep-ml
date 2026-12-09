@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:01:43.410Z",
+  "generated_at": "2026-12-09T08:01:53.865Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -24,6 +24,19 @@
       "path": "problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product",
       "first_solved_at": "2026-12-07T06:01:42.970Z",
       "last_pushed_at": "2026-12-07T06:01:42.970Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-09T08:01:54.462Z",
+      "last_pushed_at": "2026-12-09T08:01:54.462Z",
       "language": "python",
       "lines": 8
     }
