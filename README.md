@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 5 problems · 0 labs · 2 math · 6 intuition
+**14** solved · 6 problems · 0 labs · 2 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [First N Fibonacci Numbers](https://www.deep-ml.com/problems/1151) | easy | 2026-12-11 | [solution](problems/1151-first-n-fibonacci-numbers) |
 | [Linear Regression Using Gradient Descent](https://www.deep-ml.com/problems/15) | easy | 2026-12-11 | [solution](problems/0015-linear-regression-using-gradient-descent) |
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-11 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-12-07 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
