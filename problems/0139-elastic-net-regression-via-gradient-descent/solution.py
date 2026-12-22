@@ -30,16 +30,23 @@ def elastic_net_gradient_descent(
 
     
     for i in range(n_itr):
-        #index = np.random.choice(m,size=batchsize, replace=False)
-        #x1 = X[index]
-        #y1 = y[index].ravel()
+        # index = np.random.choice(m,size=batchsize, replace=False)
+        # x1 = X[index]
+        # y1 = y[index].ravel()
+        # t +=1
+        # g = getgradient(x1,w,y1,alpha1,alpha2)
+        # mt =adams1*mt + (1-adams1)*g
+        # vt = adams2 *vt + (1-adams2)*(g**2)
+
+        # m_cap = mt/(1-adams1**t)
+        # v_cap = vt/(1-adams2**t)
+        # w =w - learning_rate*m_cap/(np.sqrt(v_cap)+ 1e-6)
+
         x1=X
         y1 =y.flatten()
-        t +=1
         g = getgradient(x1,w,y1,alpha1,alpha2)
+        w= w- learning_rate *g
 
-
-        w =w - learning_rate*g
         if np.linalg.norm(g[:-1],ord=1)< tol :
             break
 

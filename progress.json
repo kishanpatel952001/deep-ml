@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:31:51.977Z",
+  "generated_at": "2026-12-22T17:35:12.051Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -318,9 +318,9 @@
       "url": "https://www.deep-ml.com/problems/139",
       "path": "problems/0139-elastic-net-regression-via-gradient-descent",
       "first_solved_at": "2026-12-22T17:31:51.660Z",
-      "last_pushed_at": "2026-12-22T17:31:51.660Z",
+      "last_pushed_at": "2026-12-22T17:35:11.834Z",
       "language": "python",
-      "lines": 48
+      "lines": 55
     }
   }
 }
