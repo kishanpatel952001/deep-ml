@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:39:37.143Z",
+  "generated_at": "2026-12-22T18:42:09.158Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -360,6 +360,19 @@
       "last_pushed_at": "2026-12-22T18:39:36.483Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:greedy-trap": {
+      "kind": "intuition",
+      "id": "greedy-trap",
+      "title": "The greedy trap",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/greedy-trap",
+      "path": "intuition/greedy-trap-the-greedy-trap",
+      "first_solved_at": "2026-12-22T18:42:08.663Z",
+      "last_pushed_at": "2026-12-22T18:42:08.663Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }

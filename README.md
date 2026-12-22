@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**28** solved · 17 problems · 1 labs · 2 math · 8 intuition
+**29** solved · 17 problems · 1 labs · 2 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -51,6 +51,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-19 | [solution](intuition/fair-share-fair-share) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-10 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-09 | [solution](intuition/match-score-match-score) |
+| [The greedy trap](https://www.deep-ml.com/intuition/greedy-trap) | easy | 2026-12-22 | [solution](intuition/greedy-trap-the-greedy-trap) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-11 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-10 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-22 | [solution](intuition/too-small-to-store-too-small-to-store) |
