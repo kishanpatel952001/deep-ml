@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 16 problems · 1 labs · 2 math · 7 intuition
+**27** solved · 17 problems · 1 labs · 2 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-11 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-12-07 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
 | [Tensor Puzzle: Sum a Vector with a Dot Product](https://www.deep-ml.com/problems/1269) | easy | 2026-12-07 | [solution](problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product) |
+| [Token Embedding Lookup Table](https://www.deep-ml.com/problems/945) | easy | 2026-12-22 | [solution](problems/0945-token-embedding-lookup-table) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-12-22 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [Elastic Net Regression via Gradient Descent](https://www.deep-ml.com/problems/139) | medium | 2026-12-22 | [solution](problems/0139-elastic-net-regression-via-gradient-descent) |
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-12-11 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
